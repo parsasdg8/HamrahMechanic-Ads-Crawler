@@ -330,11 +330,13 @@ The recommended order is:
 Database → Crawler → Server → Client
 
 
-Client
+```
+
 👨‍💻 Author
 
 Parsa Sadeghi
 
 GitHub:
-
 <a href="https://github.com/parsasdg8"> <img src="https://img.shields.io/badge/GitHub-parsasdg8-181717?style=for-the-badge&logo=github" alt="GitHub"> </a>
+
+

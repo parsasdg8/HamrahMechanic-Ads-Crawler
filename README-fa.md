@@ -1,8 +1,4 @@
----
 
-# `README-fa.md`
-
-```markdown
 # 🚗 خزنده آگهی خودرو
 
 <p align="center">

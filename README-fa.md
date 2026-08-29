@@ -36,7 +36,7 @@
 
 ```text
                  ┌──────────────────┐
-                 │   وب‌سایت هدف    │
+                 │    وب‌سایت هدف    │
                  └────────┬─────────┘
                           │
                           ▼
@@ -329,11 +329,6 @@ Client را قبل از Server اجرا نکنید.
 ترتیب صحیح:
 
 Database → Crawler → Server → Client
-👨‍💻 سازنده
-
-Parsa Sadeghi
-
-<a href="https://github.com/parsasdg8"> <img src="https://img.shields.io/badge/GitHub-parsasdg8-181717?style=for-the-badge&logo=github" alt="GitHub"> </a>
 📄 مجوز
 
 این پروژه با هدف آموزشی و توسعه نرم‌افزاری ایجاد شده است.
@@ -342,8 +337,6 @@ Parsa Sadeghi
 ### ساختار نهایی Repository
 
 در نهایت بهتره ریشه پروژه‌ات این شکلی باشد:
-
-```text
 Car-Ads-Crawler/
 │
 ├── crawler/
@@ -355,3 +348,15 @@ Car-Ads-Crawler/
 ├── requirements.txt
 ├── README.md
 └── README-fa.md
+
+
+```
+
+
+
+
+👨‍💻 سازنده
+
+Parsa Sadeghi
+
+<a href="https://github.com/parsasdg8"> <img src="https://img.shields.io/badge/GitHub-parsasdg8-181717?style=for-the-badge&logo=github" alt="GitHub"> </a>
